@@ -1,0 +1,307 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Subrat Patra · @Levianeer — Business Analytics & Data Portfolio</title>
+  <meta name="description" content="Personal Business Analytics & Data Engineering portfolio of Subrat Patra (@Levianeer) featuring Dissertation-I, Sustain-a-thon 2.0, EdiGlobe SIP, SQL Retail & ACID projects, and AniList favorites." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@500;600;700&family=Space+Grotesk:wght@600;700;800&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="nav">
+    <div class="container nav-inner">
+      <a class="brand" href="#top">
+        <span class="brand-mark">SP</span>
+        <span>
+          Subrat Patra
+          <small>@Levianeer · Analytics</small>
+        </span>
+      </a>
+
+      <nav class="nav-links" id="navLinks" aria-label="Primary navigation">
+        <a href="#projects">Projects</a>
+        <a href="#experience">Experience</a>
+        <a href="#skills">Skills</a>
+        <a href="#certifications">Certifications</a>
+        <a href="#sanctuary">AniList</a>
+        <a href="#resumes">Resumes</a>
+      </nav>
+
+      <div style="display:flex;align-items:center;gap:0.55rem;">
+        <button class="divergence-btn" id="divergenceBtn" title="Click to shift worldline (Steins;Gate)" aria-label="Divergence meter">
+          <span class="divergence-dot"></span>
+          <span id="divergenceValue">1.048596</span>
+        </button>
+        <button class="menu-toggle" id="menuToggle" aria-label="Toggle menu">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero">
+      <div class="container hero-grid">
+        <div>
+          <span class="eyebrow">● Business Analytics · Data Engineering · Strategy</span>
+          <h1>
+            Turning noisy data into<br />
+            <span class="accent">decisive worldlines.</span>
+          </h1>
+          <p class="hero-sub">
+            I'm <strong>Subrat Patra</strong> (<strong>@Levianeer</strong>) — an MBA (Business Analytics) scholar at Sharda University (<strong>9.225 CGPA</strong>) and former <strong>Software Engineer at Kipi.bi</strong> (5TB+ Snowflake DW &amp; AWS ETL). I combine <strong>equivalent-exchange rigor</strong>, SQL precision, ML modeling, and sustainability strategy to ship measurable business outcomes.
+          </p>
+
+          <div class="hero-actions">
+            <a class="btn btn-primary" href="#projects">Explore Case Studies ↓</a>
+            <a class="btn btn-secondary" href="./resumes/Subrat_Patra_Resume_1_Page.pdf" target="_blank" rel="noopener">1-Page Resume (PDF)</a>
+            <a class="btn btn-amber" href="./resumes/Subrat_Patra_Resume_2_Page.pdf" target="_blank" rel="noopener">2-Page Resume (PDF)</a>
+          </div>
+
+          <div class="contact-pills">
+            <a class="contact-pill" href="mailto:patrasubrat98@gmail.com">✉ patrasubrat98@gmail.com</a>
+            <a class="contact-pill" href="tel:+918188818979">☎ +91 8188818979</a>
+            <span class="contact-pill">📍 Dantan, West Bengal, India</span>
+            <a class="contact-pill" href="https://www.linkedin.com/in/subrat-patra-406646213" target="_blank" rel="noopener noreferrer">in/subrat-patra-406646213</a>
+            <a class="contact-pill" href="https://anilist.co/user/Levianeer/" target="_blank" rel="noopener noreferrer">AniList · Levianeer</a>
+          </div>
+        </div>
+
+        <aside class="dossier-card" aria-label="Levianeer Profile Dossier">
+          <div class="dossier-banner">
+            <span class="dossier-tag">Future Gadget Lab · Dossier</span>
+            <span class="dossier-tag">ID: S074</span>
+          </div>
+          <div class="dossier-body">
+            <div class="avatar-wrap">
+              <img class="avatar" src="https://s4.anilist.co/file/anilistcdn/user/avatar/large/b5323062-4olx1dhiQEgb.jpg" data-name="Hachiman Hikigaya" alt="Levianeer Avatar (Hachiman Hikigaya)" />
+              <div class="avatar-meta">
+                <h2>Subrat Patra</h2>
+                <p>anilist.co/user/Levianeer</p>
+              </div>
+            </div>
+            <p class="dossier-quote">
+              “Even if a problem shifts across timelines, disciplined data and grounded strategy lock in the winning worldline.”
+            </p>
+            <div class="dossier-mini-stats">
+              <div class="mini-stat">
+                <strong>568</strong>
+                <span>Anime</span>
+              </div>
+              <div class="mini-stat">
+                <strong>12,563</strong>
+                <span>Episodes</span>
+              </div>
+              <div class="mini-stat">
+                <strong>211.4d</strong>
+                <span>Watched</span>
+              </div>
+            </div>
+            <div class="dossier-footer">
+              <span>Top Vibe: Steins;Gate · FMAB · One Piece</span>
+              <a href="#sanctuary">46 Faves →</a>
+            </div>
+          </div>
+        </aside>
+      </div>
+    </section>
+
+    <!-- Metrics Ribbon -->
+    <div class="container">
+      <div class="metrics-ribbon reveal">
+        <div class="metric-tile">
+          <div class="metric-value">9.225<span style="color:var(--crimson);font-size:1.1rem;">/10</span></div>
+          <div class="metric-label">MBA Business Analytics</div>
+          <div class="metric-sub">Sharda University · 2025–2027</div>
+        </div>
+        <div class="metric-tile">
+          <div class="metric-value">5TB<span style="color:var(--amber);">+</span></div>
+          <div class="metric-label">Snowflake DW Managed</div>
+          <div class="metric-sub">30% faster processing · Kipi.bi</div>
+        </div>
+        <div class="metric-tile">
+          <div class="metric-value">97<span style="color:var(--green);">%</span></div>
+          <div class="metric-label">ML Ad-Click Accuracy</div>
+          <div class="metric-sub">0.9801 Precision · 0.9705 F1</div>
+        </div>
+        <div class="metric-tile">
+          <div class="metric-value">17<span style="color:var(--blue);">+</span></div>
+          <div class="metric-label">Verified Certifications</div>
+          <div class="metric-sub">10 EY · NPTEL Elite Silver · dbt/Snowflake</div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Projects -->
+    <section id="projects" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">// Arc Portfolio · Click any card for deep-dive visuals</div>
+            <h2>Flagship Projects &amp; Case Studies</h2>
+            <p>Each flagship build is paired with a favorite character reflecting its core discipline — from strategic fleet allocation to fault-tolerant SQL architecture and flood-resilient IoT engineering.</p>
+          </div>
+        </div>
+
+        <div class="filter-row" id="projectFilters"></div>
+        <div class="projects-grid" id="projectsGrid"></div>
+
+        <h3 style="margin:2.4rem 0 0.25rem;font-family:var(--display);font-size:1.25rem;">Additional Builds &amp; Analytics Work</h3>
+        <p style="margin:0;color:var(--muted);font-size:0.88rem;">Earlier engineering, BI dashboards, forecasting, and product strategy initiatives.</p>
+        <div class="builds-grid" id="buildsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Experience -->
+    <section id="experience" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">// Career Arc</div>
+            <h2>Professional Experience</h2>
+            <p>Bridging enterprise cloud data engineering with MBA-level business strategy and predictive analytics.</p>
+          </div>
+        </div>
+        <div class="timeline" id="expTimeline"></div>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">// Technical Arsenal</div>
+            <h2>Skills &amp; Tooling</h2>
+            <p>Full-stack analytics from raw relational schemas and cloud ETL to executive Tableau/Power BI storytelling and statistical modeling.</p>
+          </div>
+        </div>
+        <div class="skills-grid" id="skillsGrid"></div>
+      </div>
+    </section>
+
+    <!-- Certifications -->
+    <section id="certifications" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">// Credentials Vault</div>
+            <h2>Certifications &amp; Honors</h2>
+            <p>Continuous mastery across Ernst &amp; Young analytics tracks, IIT Roorkee NPTEL, cloud data platforms, and EdiGlobe.</p>
+          </div>
+        </div>
+        <div class="cert-layout">
+          <div class="cert-panel">
+            <h3><span style="color:var(--gold);">◆</span> 10 Ernst &amp; Young (EY) Analytics Certifications</h3>
+            <div class="cert-grid" id="eyCertGrid"></div>
+          </div>
+          <div class="cert-panel">
+            <h3><span style="color:var(--green);">◆</span> Platform, Academic &amp; Internship Credentials</h3>
+            <div class="cert-list" id="otherCertList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Education & Leadership -->
+    <section id="education" class="reveal">
+      <div class="container">
+        <div class="section-head">
+          <div>
+            <div class="section-kicker">// Origin Story &amp; Guild Roles</div>
+            <h2>Education &amp; Leadership</h2>
+          </div>
+        </div>
+        <div class="edu-lead-grid">
+          <div class="cert-panel">
+            <h3>Education</h3>
+            <div id="eduList"></div>
+          </div>
+          <div class="cert-panel">
+            <h3>Leadership &amp; Extracurriculars</h3>
+            <div id="leadList"></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- AniList Sanctuary -->
+    <section id="sanctuary" class="reveal">
+      <div class="container">
+        <div class="sanctuary-wrap">
+          <div class="section-head" style="margin-bottom:1.4rem;">
+            <div>
+              <div class="section-kicker">// Off-Clock · anilist.co/user/Levianeer</div>
+              <h2>The Lab — Favorite Anime &amp; Characters</h2>
+              <p>Because great analysts have stories that fuel how they think: time loops (<em>Steins;Gate</em>), mind games (<em>Kaguya-sama</em>, <em>MONSTER</em>, <em>Code Geass</em>), relentless grit (<em>One Piece</em>, <em>Hunter × Hunter</em>, <em>FMAB</em>), and quiet observation (<em>Oregairu</em>).</p>
+            </div>
+            <a class="btn btn-secondary" href="https://anilist.co/user/Levianeer/" target="_blank" rel="noopener noreferrer">Open AniList Profile ↗</a>
+          </div>
+
+          <h4 style="margin:0 0 0.85rem;font-family:var(--display);color:#fbbf24;font-size:0.95rem;">★ Top 7 Favorite Anime</h4>
+          <div class="anime-top-grid" id="animeTopGrid"></div>
+
+          <div class="stats-split">
+            <div class="stats-box">
+              <h4>Top Genre Distribution (568 Total Entries)</h4>
+              <div id="genreBars"></div>
+            </div>
+            <div class="stats-box">
+              <h4>Format Breakdown &amp; Scores</h4>
+              <p style="margin:0;color:var(--muted);font-size:0.84rem;">Mean Score: <strong style="color:#fff;">68.6 / 100</strong> · 7 Perfect 10/10s (led by <em>Steins;Gate</em> &amp; <em>One Piece Fan Letter</em>) · Currently on Ep 1,155 of <em>One Piece</em>.</p>
+              <div class="format-pills" id="formatPills"></div>
+            </div>
+          </div>
+
+          <div style="display:flex;justify-content:space-between;align-items:center;gap:1rem;flex-wrap:wrap;margin-bottom:0.85rem;">
+            <h4 style="margin:0;font-family:var(--display);font-size:1.05rem;">All 46 Favorite Characters</h4>
+            <span style="font-family:var(--mono);font-size:0.74rem;color:var(--dim);">Filter by universe / vibe</span>
+          </div>
+          <div class="filter-row" id="charFilters"></div>
+          <div class="chars-grid" id="charsGrid"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Resume Hub -->
+    <section id="resumes" class="reveal">
+      <div class="container">
+        <div class="resume-hub">
+          <div>
+            <div class="section-kicker" style="margin-bottom:0.25rem;">// Download Updated Resumes</div>
+            <h2>Ready for 1-Page &amp; 2-Page Review</h2>
+            <p>Both formats include Dissertation-I, Sustain-a-thon 2.0, EdiGlobe SIP (Major &amp; Mini ML projects), SQL Retail &amp; ACID projects, Kipi.bi experience, and all 10 EY + NPTEL certifications.</p>
+          </div>
+          <div style="display:flex;flex-wrap:wrap;gap:0.75rem;">
+            <a class="btn btn-primary" href="./resumes/Subrat_Patra_Resume_1_Page.pdf" target="_blank" rel="noopener">↓ 1-Page Resume (PDF)</a>
+            <a class="btn btn-secondary" href="./resumes/Subrat_Patra_Resume_2_Page.pdf" target="_blank" rel="noopener">↓ 2-Page Resume (PDF)</a>
+            <a class="btn btn-amber" href="./resumes/Subrat_Patra_Resume_1_Page.docx">1-Page DOCX</a>
+            <a class="btn btn-secondary" href="./resumes/Subrat_Patra_Resume_2_Page.docx">2-Page DOCX</a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <div class="container footer-inner">
+      <span>© 2026 Subrat Patra (@Levianeer) · Built with Steins;Gate precision &amp; One Piece grit.</span>
+      <div style="display:flex;gap:1.1rem;flex-wrap:wrap;">
+        <a href="mailto:patrasubrat98@gmail.com">Email</a>
+        <a href="https://www.linkedin.com/in/subrat-patra-406646213" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+        <a href="https://anilist.co/user/Levianeer/" target="_blank" rel="noopener noreferrer">AniList</a>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Case Study Modal -->
+  <div class="modal-backdrop" id="modalBackdrop" role="dialog" aria-modal="true" aria-label="Project case study details">
+    <div class="modal" id="modalContent"></div>
+  </div>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+</body>
+</html>
